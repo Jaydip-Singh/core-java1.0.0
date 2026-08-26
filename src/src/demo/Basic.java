@@ -1,9 +1,9 @@
-package src.first;
+package src.demo;
 
 public class Basic {
     public static void main(String[] args) {
 
-        System.out.println("first line in basic ");
+        System.out.println(" welcome to Java world ");
 
     }
 }
